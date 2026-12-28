@@ -1778,6 +1778,7 @@ ASAHI_TESTS = {
     'sleep-deep-veto-tests.py': [([], PASS)]
         + mutations('--mutation', ('core-ignores-veto', 'drivers-ignored',
                                    'mbox-lost-ignored', 'enclave-missing-ignored',
+                                   'panel-ignored',
                                    'cold-restore-keeps-enclave', 'enclave-silent-ignored',
                                    'pmp-error-ignored', 'pmp-stopped-ignored',
                                    'acio-silent'), []),
